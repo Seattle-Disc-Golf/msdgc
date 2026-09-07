@@ -17,7 +17,10 @@ export async function getFile(env, path) {
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`GitHub GET ${path}: ${res.status}`);
   const data = await res.json();
-  return { content: atob(data.content.replace(/\s/g, '')), sha: data.sha };
+  // atob() yields a Latin-1 binary string; decode the bytes as UTF-8 so emoji and
+  // accented characters survive the round trip (putFile encodes as UTF-8).
+  const bytes = Uint8Array.from(atob(data.content.replace(/\s/g, '')), c => c.charCodeAt(0));
+  return { content: new TextDecoder().decode(bytes), sha: data.sha };
 }
 
 export async function putFile(env, path, content, sha, message) {

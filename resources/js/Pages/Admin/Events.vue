@@ -2,6 +2,7 @@
 import { ref, onMounted } from 'vue';
 import { useRouter } from 'vue-router';
 import AdminLayout from '@/Layouts/AdminLayout.vue';
+import EmojiPicker from '@/Components/EmojiPicker.vue';
 
 const router = useRouter();
 const events = ref([]);
@@ -148,8 +149,7 @@ onMounted(loadEvents);
           </div>
           <div>
             <label class="block text-sm font-medium text-gray-700 mb-1">Symbol / Emoji</label>
-            <input v-model="form.symbol" type="text" placeholder="📅"
-              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <EmojiPicker v-model="form.symbol" />
           </div>
           <div>
             <label class="block text-sm font-medium text-gray-700 mb-1">Start Time</label>

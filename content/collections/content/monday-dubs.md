@@ -1,8 +1,8 @@
 ---
 id: 2f9072b3-4798-4c1e-991c-dbd4ea60432a
 blueprint: dubs
-title: 'Monday Putting League'
-header1: 'Monday Putting League'
+title: 'Yearly Schedule'
+header1: 'Yearly Schedule'
 ---
 
 <table id="golf-schedule">
@@ -14,15 +14,15 @@ header1: 'Monday Putting League'
     </tr>
   </thead>
   <tbody>
-    <tr><td class="event-name">Monday Putting League</td><td>Mar 9, 16 &amp; 23</td><td>4:30 pm</td></tr>
-    <tr><td class="event-name">Work Party <span class="badge party">🛠</span></td><td>Mar 21</td><td>9:00 am</td></tr>
-    <tr><td class="event-name">Monday Putting League</td><td>Mar 30, Apr 6 &amp; 13</td><td>5:00 pm</td></tr>
-    <tr><td class="event-name">Jackson Spring <span class="badge special">★</span></td><td>Apr 11</td><td>—</td></tr>
-    <tr><td class="event-name">Four Twenty <span class="badge special">420</span></td><td>Apr 20</td><td>4:20 pm</td></tr>
-    <tr><td class="event-name">Monday Putting League <span class="badge">Spring &amp; Summer</span></td><td>Apr 20 – Aug 24</td><td>5:30 pm</td></tr>
-    <tr><td class="event-name">Work Party <span class="badge party">🛠</span></td><td>May 16</td><td>9:00 am</td></tr>
-    <tr><td class="event-name">Monday Putting League</td><td>Aug 31, Sep 7 &amp; 14</td><td>5:00 pm</td></tr>
-    <tr><td class="event-name">Monday Putting League</td><td>Sep 21, 28 &amp; Oct 5</td><td>4:00 pm</td></tr>
+    <tr class="done"><td class="event-name">Monday Dubs</td><td>Mar 9, 16 &amp; 23</td><td>4:30 pm</td></tr>
+    <tr class="done"><td class="event-name">Work Party <span class="badge party">🛠</span></td><td>Mar 21</td><td>9:00 am</td></tr>
+    <tr class="done"><td class="event-name">Monday Dubs</td><td>Mar 30, Apr 6 &amp; 13</td><td>5:00 pm</td></tr>
+    <tr class="done"><td class="event-name">Jackson Spring <span class="badge special">★</span></td><td>Apr 11</td><td>—</td></tr>
+    <tr class="done"><td class="event-name">Four Twenty <span class="badge special">420</span></td><td>Apr 20</td><td>4:20 pm</td></tr>
+    <tr class="done"><td class="event-name">Monday Dubs <span class="badge">Spring &amp; Summer</span></td><td>Apr 20 – Aug 24</td><td>5:30 pm</td></tr>
+    <tr class="done"><td class="event-name">Work Party <span class="badge party">🛠</span></td><td>May 16</td><td>9:00 am</td></tr>
+    <tr><td class="event-name">Monday Dubs</td><td><s>Aug 31</s>, Sep 7 &amp; 14</td><td>5:00 pm</td></tr>
+    <tr><td class="event-name">Monday Dubs</td><td>Sep 21, 28 &amp; Oct 5</td><td>4:00 pm</td></tr>
     <tr><td class="event-name">Jackson Fall <span class="badge special">★</span></td><td>Oct 17</td><td>—</td></tr>
     <tr><td class="event-name">Work Party <span class="badge party">🛠</span></td><td>Oct 24</td><td>9:00 am</td></tr>
   </tbody>

@@ -71,7 +71,7 @@ onMounted(load);
       </div>
 
       <div v-else class="bg-white rounded-xl shadow p-6">
-        <h2 class="text-2xl font-bold bangers mb-6">Monday Putting League</h2>
+        <h2 class="text-2xl font-bold bangers mb-6">Yearly Schedule</h2>
         <form @submit.prevent="save" class="flex flex-col gap-4">
           <div>
             <label class="block text-sm font-medium text-gray-700 mb-1">Section Title</label>

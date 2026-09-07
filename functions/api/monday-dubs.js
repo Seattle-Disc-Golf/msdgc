@@ -52,12 +52,12 @@ export async function onRequestPut({ request, env }) {
   if (!file) return Response.json({ error: 'File not found' }, { status: 404 });
 
   const { fm } = parseMd(file.content);
-  fm.header1 = data.header1 || fm.header1 || 'Monday Putting League';
+  fm.header1 = data.header1 || fm.header1 || 'Yearly Schedule';
 
   const content = buildMd(fm, data.body || '');
 
   try {
-    await putFile(env, FILE_PATH, content, file.sha, 'Update Monday Putting League content');
+    await putFile(env, FILE_PATH, content, file.sha, 'Update Monday Dubs schedule');
     return Response.json({ ok: true });
   } catch (e) {
     return Response.json({ error: e.message }, { status: 500 });

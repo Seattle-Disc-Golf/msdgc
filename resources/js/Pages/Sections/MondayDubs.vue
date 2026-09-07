@@ -1,6 +1,6 @@
 <template>
     <div :class="cardStyle" class="bg-zinc-800 text-white col-span-1">
-        <p class="uppercase font-bold text-6xl bangers">{{ mondayDubsData?.item?.header1 || 'Monday Putting League' }}</p>
+        <p class="uppercase font-bold text-6xl bangers">{{ mondayDubsData?.item?.header1 || 'Yearly Schedule' }}</p>
         <div class="monday-content" v-html="mondayDubsData?.item?.content_html || defaultContent"></div>
     </div>
 </template>
@@ -54,6 +54,19 @@ onMounted(async () => {
     padding: 0.35rem 0.5rem;
     border-bottom: 1px solid rgba(255,255,255,0.08);
     vertical-align: top;
+}
+
+.monday-content :deep(tr.done td) {
+    text-decoration: line-through;
+    color: rgba(255,255,255,0.4);
+}
+
+.monday-content :deep(tr.done .badge) {
+    opacity: 0.4;
+}
+
+.monday-content :deep(s) {
+    color: rgba(255,255,255,0.4);
 }
 
 .monday-content :deep(.badge) {

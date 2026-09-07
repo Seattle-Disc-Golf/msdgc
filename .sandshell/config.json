@@ -1,0 +1,33 @@
+{
+  "archiveInterval" : 1800,
+  "configured" : true,
+  "kits" : [
+
+  ],
+  "mcpServers" : [
+
+  ],
+  "mcpURL" : "https:\/\/gateway.docker.com",
+  "policy" : {
+    "selections" : [
+      {
+        "path" : "file:\/\/\/Users\/xmas\/Downloads\/",
+        "readonly" : true
+      },
+      {
+        "path" : "file:\/\/\/Users\/xmas\/Documents\/",
+        "readonly" : true
+      },
+      {
+        "path" : "file:\/\/\/Users\/xmas\/Pictures\/",
+        "readonly" : true
+      },
+      {
+        "path" : "file:\/\/\/Users\/xmas\/Desktop\/",
+        "readonly" : true
+      }
+    ]
+  },
+  "primaryAgent" : "claude",
+  "schemaVersion" : 1
+}

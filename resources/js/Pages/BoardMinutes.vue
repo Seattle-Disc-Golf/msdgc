@@ -62,8 +62,11 @@ onMounted(async () => {
     }
 });
 
+// Parse 'YYYY-MM-DD' as a local date (new Date('YYYY-MM-DD') is UTC and shows a day early in US time zones)
+const parseDate = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '') ? new Date(d + 'T00:00:00') : new Date(d || 0);
+
 const formatDate = (dateString) => {
-    const date = new Date(dateString);
+    const date = parseDate(dateString);
     return date.toLocaleDateString('en-US', {
         year: 'numeric',
         month: 'long',
